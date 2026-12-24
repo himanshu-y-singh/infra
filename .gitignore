@@ -1,0 +1,27 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Build output (Lambda zips)
+**/build/
+
+# Local secrets: never commit these
+*.auto.tfvars
+secrets.tfvars
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
